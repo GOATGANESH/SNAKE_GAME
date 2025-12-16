@@ -1,0 +1,164 @@
+*{
+padding:0px;
+margin:0px;
+box-sizing:border-box;
+font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+color:white;
+}
+
+:root{
+    /* background-colors  */
+    --bg-primary-color:#fff;
+    --bg-secondary-color:#161515;
+
+    /* -------->TEXT==COLORS<-------- */
+    --text-primary-color:#222;
+    --text-secondary-color:#fff;
+
+    /* BORDER COLORS  */
+    --border-primary-color:#fff;
+    --border-secondary-color:#222;
+
+    /* SPACING VARIABLES */
+    --space-xs:4px;
+    --space-sm:8px;
+    --space-md:16px;
+    --space-lg:32px;
+    --space-xl:48px;
+
+
+}
+
+html,body{
+width:100%;
+min-height:100vh;
+background-color:var(--bg-secondary-color);
+position: relative;
+}
+
+main,section{
+    width: 100%;
+    min-height: 96vh;
+    /* border:1px solid var(--bg-primary-color); */
+    display: flex;
+    flex-direction: column;
+    padding:var(--space-md);
+
+}
+
+.infos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding:var(--space-lg);
+}
+#second-div{
+    display: flex;
+    gap:3px;
+    align-items: center;
+}
+#second-div #start-game{
+    font-size:20px;
+    font-weight: 200;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding:var(--space-md);
+    border-radius: 7px;
+    width:170px;
+    display: flex;
+    justify-content: center;
+    background-color: green;
+    cursor: pointer;
+}
+.info{
+    border:1px solid var(--border-primary-color);
+    padding:var(--space-md);
+    border-radius: 7px;
+    width:170px;
+    display: flex;
+    justify-content: center;
+}
+.dark-background{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: none;
+  z-index: 100;
+  backdrop-filter: blur(2px);
+}
+.overlay{
+    position:absolute;
+    width: max(600px,250px);
+    height: 250px;
+    background-color: transparent;
+    top:50%;
+    left:50%;
+    translate: -50% -50%;
+    z-index:999;
+    padding:var(--space-lg);
+    border-radius: 15px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    /* backdrop-filter: blur(4px); */
+    border:1px solid var(--bg-primary-color);
+}
+.overlay .logo>div{
+    display: flex;
+    justify-content: space-around;
+    padding:var(--space-lg);
+
+}
+.overlay .logo>div *{
+    color:#fff;
+    width: 200px;
+}
+.overlay h1{
+    color:#fff;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 900;
+    font-size: var(--space-xl);
+    text-align: center;
+    
+}
+#restart{
+    border:1px solid var(--bg-primary-color);
+    padding:6px 15px;
+    color:white;
+    outline: none;
+    background-color:transparent;
+    font-size:20px;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.board{
+    border:1px solid white;
+    flex-grow: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(50px,1fr));
+    grid-template-rows: repeat(auto-fill,minmax(50px,1fr));
+}
+
+.box{
+    width: 50px;
+    height: 50px;
+    border:1px solid rgb(97, 96, 96);
+    border-radius: 50%;
+}
+
+.fill{
+    background-color: #fff;
+}
+.food-color{
+    background-color: yellow;
+}
+
+@media screen and (max-width:672px) {
+    .infos{
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <audio src="music.mp3" loop id="bg"></audio>
+    <main>
+      <section>
+        <div class="dark-background"></div>
+        <div class="overlay">
+          <div class="logo">
+            <h1>GAME OVER !!!</h1>
+            <div>
+              <h2>SCORE : <span id="final-score"></span></h2>
+              <h2>HIGH SCORE : <span id="final-high-score"></span></h2>
+            </div>
+          </div>
+          <div class="controls">
+            <button id="restart">Restart</button>
+          </div>
+        </div>
+        <div class="infos">
+          <div class="info high-score-container">
+            <h3>High Score : <span id="hscr">0</span></h3>
+          </div>
+          <div id="second-div">
+            <div class="info score-container">
+              <h3>Score : <span id="scr">0</span></h3>
+            </div>
+            <div class="start-game-container">
+                <button id="start-game">Start Game</button>
+            </div>
+          </div>
+          <div class="info time-container">
+            <h3>Time : <span id="time">00:00</span></h3>
+          </div>
+        </div>
+        <div class="board"></div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
